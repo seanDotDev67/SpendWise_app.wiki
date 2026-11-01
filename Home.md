@@ -1,3 +1,5 @@
+> **Database documentation:** see [Database Documentation](Database-Documentation) (ERD, data dictionary, relationships, workflows, evaluation).
+
 # SpendWise System Architecture and User Flows
 
 ## Overview
